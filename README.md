@@ -1,5 +1,7 @@
 # 💰 FinWise AI — Smart Personal Financial Analysis & Budget Assistant
 
+https://finwise-assistant.streamlit.app/
+
 ![FinWise AI Banner](https://img.shields.io/badge/LangChain-100%25%20Rubric%20Compliant-blue?style=for-the-badge&logo=langchain)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-red?style=for-the-badge&logo=streamlit)
 ![Python](https://img.shields.io/badge/Python-3.10+-yellow?style=for-the-badge&logo=python)
